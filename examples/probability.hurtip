@@ -1,0 +1,15 @@
+// Proposed API - runtime integration pending.
+
+Import random
+
+view(random.bool(0))
+view(random.bool(0.25))
+view(random.bool(0.50))
+view(random.bool(0.75))
+view(random.bool(1))
+
+If random.bool(0.75) {
+    view("Success")
+} Else {
+    view("Try again")
+}
