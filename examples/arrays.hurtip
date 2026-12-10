@@ -1,0 +1,18 @@
+// Proposed API - runtime integration pending.
+
+Import random
+
+Create numbers = [10, 20, 30, 40, 50]
+
+view(random.choice(numbers))
+view(random.shuffle(numbers))
+view(random.sample(numbers, 3))
+
+Create mixed = [42, "Hurtip", True]
+
+view(random.choice(mixed))
+view(random.shuffle(mixed))
+view(random.sample(mixed, 2))
+
+view(numbers)
+view(mixed)

@@ -1,0 +1,15 @@
+// Proposed API - runtime integration pending.
+
+Import random
+
+random.seed(42)
+
+view(random.int(1, 6))
+view(random.int(-10, 10))
+
+view(random.float())
+view(random.float(1.5, 10.5))
+
+view(random.bool())
+
+random.seed()
